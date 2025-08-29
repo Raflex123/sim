@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        Wiu
+    </title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        body.fade-in {
+            opacity: 1;
+        }
+    </style>
+
+</head>
+
+<body style="margin: 10px; font-family: Arial; background-color: white; ">
+    <div style="background-color: darkred; padding: 20px 0; border-radius: 20px; color: white;">
+
+        <div style="text-align: center;">
+
+            <h1>
+                Wiu
+            </h1>
+
+        </div>
+
+        <div style="background-color: darkgray; padding: 20px; border-radius: 30px 30px 0 0;">
+            <ul
+                style="list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: 40px; align-items: center;">
+                <li><a href="30PraUm htmlTeste.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Início</a></li>
+                <li style="font-size: 18px; font-weight: bold;">|</li>
+                <li><a href="Matueparte30.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Matuê</a></li>
+                <li style="font-size: 18px; font-weight: bold;">|</li>
+                <li><a href="WiuParte30.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Wiu</a></li>
+                <li style=" font-size: 18px; font-weight: bold;">|</li>
+                <li><a href="TetoParte30.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Teto</a></li>
+                <li style=" font-size: 18px; font-weight: bold;">|</li>
+                <li><a href="BrandãoParte30.html"
+                        style="color: white; text-decoration: none; font-size: 18px; font-weight: bold;">Brandão85</a>
+                </li>
+            </ul>
+        </div>
+
+
+        <div style="background-color: darkgray; padding: 15px; display: flex; border-radius: 0 0 30px 30px;">
+            <a href="BioWiu.html"
+                style="color: white; text-decoration: none; padding: 10px 0; text-align: center; background-color: #555; border-radius: 5px; margin: 0 5px; flex-grow: 1;">Biografia</a>
+
+            <a href="MúsicasWiu.html"
+                style="color: white; text-decoration: none; padding: 10px 0; text-align: center; background-color: #555; border-radius: 5px; margin: 0 5px; flex-grow: 1;">Músicas</a>
+
+            <a href="FotosWiu.html"
+                style="color: white; text-decoration: none; padding: 10px 0; text-align: center; background-color: #555; border-radius: 5px; margin: 0 5px; flex-grow: 1;">Fotos</a>
+        </div>
+
+        <div style="padding: 20px;">
+
+            <div style="text-align: center;">
+
+                <img src="https://www.zonasuburbana.com.br/wp-content/uploads/2025/05/WIU-808CLUBAFTER.webp"
+                    style="width: 1000px; height: 500px; border-radius: 10px;" alt="Imagem do Wiu">
+
+            </div>
+
+            <h2 style="line-height: 1.5;">
+                WIU (Vinicius William Sales de Lima), nascido em Fortaleza (CE) em 16 de fevereiro de 2002, é rapper,
+                cantor, compositor e produtor musical.Iniciou no FL Studio ainda muito jovem e ganhou visibilidade
+                lançando faixas no SoundCloud e YouTube antes de ser convidado em 2019 por Matuê a entrar para o selo
+                30PRAUM.
+            </h2>
+            <h3 style="line-height: 1.5;">
+                Álbuns de estúdio
+                Manual de Como Amar Errado (2022)
+                – Álbum de estreia com forte abordagem romântica-trap, tecendo influências de R&B
+                e introspecção lírica. Todas as 10 faixas estrearam no Top 200 Brasil.<br><Br>
+
+                Vagabundo de Luxo (2024)
+                – Segundo álbum que mistura trap com reggaeton, forró, piseiro e funk carioca.
+                Emplacou hits como “Rainha da Finesse”, alcançando o Top 10 Álbuns Brasil e 10 M ouvintes mensais no
+                Spotify.<br><br>
+
+                808 CLUB (mixtape/mixtape) (2025)
+                – Retorno ao trap raiz, homenagem ao som da Roland TR‑808,
+                com colaborações nacionais e internacionais (Lil Mosey, Brandão85, Yunk Vino etc.).
+            </h3>
+
+        </div>
+    </div>
+    <script>
+        window.addEventListener("load", () => {
+            document.body.classList.add("fade-in");
+        });
+
+        document.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", e => {
+                const href = link.getAttribute("href");
+                if (!href || href.startsWith("#")) return;
+                e.preventDefault();
+                document.body.style.opacity = "0";
+                setTimeout(() => {
+                    window.location.href = href;
+                }, 500);
+            });
+        });
+    </script>
+
+</body>
+
+</html>
